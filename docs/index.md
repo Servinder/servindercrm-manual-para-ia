@@ -23,3 +23,5 @@
 - Consultar [compatibilidade de agentes](compatibilidade.md) para os caminhos de skills e limitações de descoberta.
 
 - [Versionamento de skills](versionamento-skills.md)
+
+- [Skills oficiais e downloads](skills-oficiais.md)

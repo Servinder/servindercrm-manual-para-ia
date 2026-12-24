@@ -1,0 +1,6 @@
+interface:
+  display_name: "ServinderCRM ✦︎ Operação"
+  short_description: "Manual próprio da ServinderCRM para Operação"
+  default_prompt: "Use a skill servindercrm-operacao dentro do escopo autorizado."
+policy:
+  allow_implicit_invocation: true

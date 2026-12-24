@@ -8,7 +8,7 @@ O objetivo é organizar o atendimento, o relacionamento com contatos, os negóci
 
 - [AGENTS.md](AGENTS.md): regras comuns de operação para qualquer agente.
 - [CLAUDE.md](CLAUDE.md): entrada compatível com Claude, a partir das mesmas regras.
-- [Skills](.agents/skills/): três skills especializadas, com uma única fonte de conteúdo.
+- [Skills](.agents/skills/): uma skill principal, com uma única fonte de conteúdo.
 - [Documentação](docs/index.md): fluxos, dados, roteamento, testes e mapa operacional.
 - [Catálogo de telas](docs/catalogo-telas.json): referência estruturada de navegação, não uma lista de permissões garantidas.
 
@@ -23,3 +23,7 @@ Consulte [as pastas e links simbólicos](docs/compatibilidade.md). As skills sã
 ## Downloads das skills
 
 Acesse [as versões em ZIP](skills/versoes/README.md) para baixar os pacotes reais. A edição continua na fonte canônica `.agents/skills/`.
+
+## Skill própria
+
+[ServinderCRM ✦︎ Operação](.agents/skills/servindercrm-operacao/SKILL.md). [Skills oficiais recomendadas](docs/skills-oficiais.md).
