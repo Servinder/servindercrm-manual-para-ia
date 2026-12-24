@@ -21,3 +21,5 @@
 
 - Evitar dependências de leitura entre repositórios: cada manual é autônomo e seus exemplos não concedem acesso.
 - Consultar [compatibilidade de agentes](compatibilidade.md) para os caminhos de skills e limitações de descoberta.
+
+- [Versionamento de skills](versionamento-skills.md)

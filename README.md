@@ -19,3 +19,7 @@ A documentação distingue comportamento observado, procedimento recomendado e c
 ## Compatibilidade com agentes
 
 Consulte [as pastas e links simbólicos](docs/compatibilidade.md). As skills são locais a este repositório e não dependem dos manuais de administração da rede ou de parceiros.
+
+## Downloads das skills
+
+Acesse [as versões em ZIP](skills/versoes/README.md) para baixar os pacotes reais. A edição continua na fonte canônica `.agents/skills/`.
