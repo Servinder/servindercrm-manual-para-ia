@@ -8,7 +8,7 @@ O objetivo é organizar o atendimento, o relacionamento com contatos, os negóci
 
 - [AGENTS.md](AGENTS.md): regras comuns de operação para qualquer agente.
 - [CLAUDE.md](CLAUDE.md): entrada compatível com Claude, a partir das mesmas regras.
-- [Skills](.agents/skills/): uma skill principal, com uma única fonte de conteúdo.
+- [Skills](.agents/skills/): duas skills próprias, cada uma com fonte canônica.
 - [Documentação](docs/index.md): fluxos, dados, roteamento, testes e mapa operacional.
 - [Catálogo de telas](docs/catalogo-telas.json): referência estruturada de navegação, não uma lista de permissões garantidas.
 
@@ -24,13 +24,16 @@ Consulte [as pastas e links simbólicos](docs/compatibilidade.md). As skills sã
 
 Acesse [as versões em ZIP](skills/versoes/README.md) para baixar os pacotes reais. A edição continua na fonte canônica `.agents/skills/`.
 
-## Skill própria
+## Skills próprias
 
-[ServinderCRM ✦︎ Operação](.agents/skills/servindercrm-operacao/SKILL.md). [Skills oficiais recomendadas](docs/skills-oficiais.md).
+- [ServinderCRM ✦︎ Operação](.agents/skills/servindercrm-operacao/SKILL.md) · [ZIP v0006](skills/versoes/servindercrm-operacao-v0006.zip): base de operação cotidiana.
+- [ServinderCRM ✦︎ Prospecção](.agents/skills/servindercrm-prospeccao/SKILL.md) · [ZIP v0001](skills/versoes/servindercrm-prospeccao-v0001.zip): Apify direto e prospecção nativa, com uma única referência especializada.
+
+[Skills oficiais recomendadas](docs/skills-oficiais.md).
 
 ## Ecossistema de skills
 
-As três skills próprias do CRM permanecem em manuais separados por papel; a skill geral de Clientes é complementar. Consulte [recomendação contextual e links diretos dos ZIPs](docs/ecossistema-skills.md) para selecionar somente o perfil pertinente, respeitando seu acesso.
+As quatro skills próprias do CRM ficam nos manuais por escopo (Operação e Prospecção no genérico; Parceiros e Admin Rede nos específicos); a skill geral de Clientes é complementar. Consulte [recomendação contextual e links diretos dos ZIPs](docs/ecossistema-skills.md) para selecionar somente o perfil pertinente, respeitando seu acesso.
 
 ## Créditos
 

@@ -8,6 +8,7 @@
 | Tarefas, casos, retornos e agenda | [Próximas ações](tarefas-e-agenda.md) |
 | Agentes, permissões, roteadores, fluxos e conhecimento | [Agentes e roteadores](agentes-e-roteadores.md) |
 | Testes, diagnóstico e aceite | [Validação](validacao.md) |
+| Prospecção, Apify e módulo nativo | [Guia de prospecção](prospeccao.md) |
 | Navegação e fontes | [Mapa operacional](mapa.md), [catálogo JSON](catalogo-telas.json) |
 
 ## Como manter o manual

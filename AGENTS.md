@@ -50,3 +50,7 @@ Na revisão, apresente somente o que exige decisão do operador ou trabalho conj
 ## Ecossistema de skills
 
 Siga [recomendação contextual e links diretos dos ZIPs](docs/ecossistema-skills.md). Não ofereça perfis superiores sem contexto explícito de parceria/revenda ou administração de rede. Confirme autorização antes de configurar ou operar.
+
+## Prospecção empresarial
+
+Para Apify direto, listas e campanhas do módulo nativo, use [ServinderCRM ✦︎ Prospecção](.agents/skills/servindercrm-prospeccao/SKILL.md) e [guia detalhado](docs/prospeccao.md). Operação continua como base geral. Pesquisa não autoriza abordagem; confira organização, consentimento e escopo.

@@ -49,4 +49,4 @@ Para publicar uma skill fora do clone, inclua as referências de documentação 
 
 **Muse Code (Meta):** lê diretamente `.agents/skills/` na raiz do repositório, conforme [documentação de skills](https://meta-models.github.io/muse-code-sdk/next/guides/extend/skills/). Não necessita alias adicional. Para agentes web, use a abertura do repositório/arquivo via conector autorizado em vez de pressupor descoberta local.
 
-A fonte local representa apenas o papel deste manual; veja [as três skills próprias e a skill complementar de Clientes](ecossistema-skills.md). Não replique fontes de perfis restritos para outros repositórios.
+As duas fontes locais cobrem a Operação e Prospecção da organização; veja [as quatro skills próprias e a skill complementar de Clientes](ecossistema-skills.md). Não replique fontes de perfis restritos para outros repositórios.

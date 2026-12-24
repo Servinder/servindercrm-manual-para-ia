@@ -13,4 +13,4 @@ As skills oficiais são cópias do DeskcommCRM, com a marca original, revisão e
 
 Abra a origem/skill quando precisar do procedimento. Se a IA não tiver a skill instalada, consulte pelo acesso autorizado ou ofereça o ZIP ao usuário; não altere configuração global sem autorização. Não presuma que os guias externos são importáveis como agente de atendimento dentro do CRM.
 
-Para as três skills próprias e a skill geral de Clientes, consulte [o ecossistema de skills](ecossistema-skills.md).
+Para as quatro skills próprias e a skill geral de Clientes, consulte [o ecossistema de skills](ecossistema-skills.md).
