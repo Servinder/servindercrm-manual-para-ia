@@ -12,3 +12,5 @@ Os documentos complementares ficam em `references/` desta skill; no checkout, ap
 
 ## Fila de decisão conjunta
 Separe a decisão atual do acompanhamento. Apresente apenas casos que exigem uma ação ou definição agora; preserve o próximo passo em tarefa vinculada e monitoramento quando depender de resposta ou data. Reutilize a tarefa existente, reabra somente diante de novidade ou ação realmente exigível, e não confunda pendência externa com trabalho da IA não concluído. Veja [Tarefas e agenda](tarefas-e-agenda.md#fila-de-decisão-conjunta-e-acompanhamento).
+
+Para atividades recorrentes, documente [planos de tarefa](tarefas-e-agenda.md#planos-de-tarefa-reutilizáveis) distintos de tarefas, etapa de funil e fluxo de atendimento. Preserve o próximo passo e critérios verificáveis.

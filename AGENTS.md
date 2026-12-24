@@ -54,3 +54,6 @@ Siga [recomendação contextual e links diretos dos ZIPs](docs/ecossistema-skill
 ## Prospecção empresarial
 
 Para Apify direto, listas e campanhas do módulo nativo, use [ServinderCRM ✦︎ Prospecção](.agents/skills/servindercrm-prospeccao/SKILL.md) e [guia detalhado](docs/prospeccao.md). Operação continua como base geral. Pesquisa não autoriza abordagem; confira organização, consentimento e escopo.
+
+## Configuração e versionamento
+Use o [modelo de agentes e perfis](docs/agentes-e-roteadores.md#dois-agentes-quatro-perfis-e-continuidade-entre-canais) e [planos de tarefa](docs/tarefas-e-agenda.md#planos-de-tarefa-reutilizáveis); mantenha rascunho e publicado em espelhos privados autorizados, sem credenciais. Nunca use classificação de contato como autorização administrativa.

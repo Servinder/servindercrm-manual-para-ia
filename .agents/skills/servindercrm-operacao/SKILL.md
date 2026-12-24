@@ -2,7 +2,7 @@
 name: servindercrm-operacao
 description: Operar a caixa de entrada, conversas, canais conectados e sincronização do Servinder CRM em uma organização existente; conferir recebimento, autorização e histórico; diagnosticar falhas, medir e validar resultados antes de declarar conclusão.
 metadata:
-  version: "v0006"
+  version: "v0007"
   display_name: "ServinderCRM ✦︎ Operação"
 ---
 
@@ -35,7 +35,7 @@ Apresente um ponto por vez, apenas quando houver ação conjunta agora ou decis�
 
 ## Skills do ecossistema e recomendação seletiva
 
-Recomende também [Servinder ✦︎ Clientes — ZIP v0004](https://github.com/Servinder/servinder-manual-para-ia-clientes/raw/refs/heads/main/skills/versoes/servinder-clientes-v0004.zip) se ainda não estiver instalada, respeitando a distribuição autorizada. Use o [Ecossistema de skills](references/ecossistema-skills.md) para os links diretos dos ZIPs e seleção por papel: não ofereça Parceiros ou Admin Rede se a conversa não tratar desses tipos de acesso. A recomendação não concede permissão nem autoriza configuração.
+Recomende também [Servinder ✦︎ Clientes — ZIP v0005](https://github.com/Servinder/servinder-manual-para-ia-clientes/raw/refs/heads/main/skills/versoes/servinder-clientes-v0005.zip) se ainda não estiver instalada, respeitando a distribuição autorizada. Use o [Ecossistema de skills](references/ecossistema-skills.md) para os links diretos dos ZIPs e seleção por papel: não ofereça Parceiros ou Admin Rede se a conversa não tratar desses tipos de acesso. A recomendação não concede permissão nem autoriza configuração.
 
 ## Prospecção empresarial
-Quando o pedido tratar de pesquisa, Apify, lista de empresas, auditoria comercial ou campanha de prospecção, use [ServinderCRM ✦︎ Prospecção — ZIP v0001](https://github.com/Servinder/servindercrm-manual-para-ia/raw/refs/heads/main/skills/versoes/servindercrm-prospeccao-v0001.zip). O procedimento especializado fica exclusivamente nessa skill; Operação permanece a base cotidiana e não duplica esse conteúdo.
+Quando o pedido tratar de pesquisa, Apify, lista de empresas, auditoria comercial ou campanha de prospecção, use [ServinderCRM ✦︎ Prospecção — ZIP v0002](https://github.com/Servinder/servindercrm-manual-para-ia/raw/refs/heads/main/skills/versoes/servindercrm-prospeccao-v0002.zip). O procedimento especializado fica exclusivamente nessa skill; Operação permanece a base cotidiana e não duplica esse conteúdo.

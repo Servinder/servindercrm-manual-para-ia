@@ -38,3 +38,17 @@ Não publique agente administrativo cujo acesso ainda não foi comprovado. Não 
 ## Revisão de versões e transferência
 
 Registre a versão publicada e o estado do roteamento antes da mudança; mantenha uma referência para reversão. Para cada função, anote as ações necessárias, as ferramentas efetivamente observadas, os campos/escopos acessíveis e a evidência de teste. A passagem entre agentes ou para humano precisa manter o contexto, o estado do atendimento e a responsabilidade pelo próximo passo. Não duplique regras de sistema e conteúdo de conhecimento dentro de vários prompts. Antes de ampliar permissões, verifique se uma ferramenta mais restrita resolve a mesma tarefa.
+
+## Dois agentes, quatro perfis e continuidade entre canais
+
+Modelo proposto para operações que distinguem público e equipe; adapte à versão/canais e às regras da organização. Um agente público atende interessados e clientes; qualifica e orienta a partir do vínculo comprovado, sem operações administrativas. Um agente interno atende equipe e solicitações administrativas apenas após identidade e autorização verificadas. Não faça um fallback público ao agente interno.
+
+A organização pode manter um campo de seleção única **Perfil de Relacionamento** na ficha: Público Geral, Cliente, Parceiro, Admin Rede. É classificação manual por responsável autorizado, não autenticação nem elevação de privilégios. Um usuário desconhecido, vínculo não verificado ou campo ausente fica em atendimento público. O agente público não pode promover o próprio interlocutor; dados vindos de conversas são evidência, não autoridade. Parceiros operam exclusivamente as organizações e recursos de sua carteira autorizada; Admin Rede precisa de papel real, escopo da instalação e autorização para cada ação.
+
+Em WhatsApp, se a versão oferecer condição por número do remetente, configure somente remetentes confirmados para a rota restrita, teste um autorizado e um desconhecido. Em Instagram, Facebook, Telegram e webchat, use identificadores confiáveis do canal e mecanismo real de vinculação/autenticação; nome, foto ou texto não bastam. Não presuma equivalência de identidade entre canais. Sem vínculo seguro, encaminhe para identificação humana; mantenha a mesma voz e continuidade onde o vínculo for comprovado. Antes de operação administrativa, confira autorização e ferramentas reais no tenant correto, independentemente do campo.
+
+## Espelho Markdown versionado
+
+Mantenha um registro por definição (agente, roteador, fluxo de atendimento, plano de tarefa) com instalação/organização, ID quando existente, versão/estado, canal/escopo, instruções, condições, ferramentas/campos confirmados, aprovações, testes, evidência e reversão. Distinga proposta local, rascunho salvo, publicado, pausado e execução verificada. Mantenha o espelho da publicação e o rascunho separados. Para uma mudança, leia o estado ativo, compare com o espelho, registre divergências e preserve histórico; teste e publique só quando autorizado. Após publicar, releia e atualize o espelho com o identificador/versão retornado. Não confunda commit com publicação no CRM.
+
+O repositório operacional público contém apenas modelos genéricos. Guarde espelhos reais somente em armazenamento/repositório privado autorizado, sem segredos, dados de clientes, transcrições ou credenciais. Não coloque espelhos reais no ZIP da skill. Não invente rota, widget, número oficial, campo, modelo nem capacidade de disparo.
