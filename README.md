@@ -1,0 +1,17 @@
+# Servinder CRM — Manual para IA
+
+Manual operacional para agentes de IA que utilizam o Servinder CRM (baseado no DeskcommCRM) em nome de uma empresa usuária do sistema.
+
+O objetivo é organizar o atendimento, o relacionamento com contatos, os negócios, as tarefas e a operação dos agentes com segurança e rastreabilidade. Não é um manual de instalação, administração da infraestrutura, desenvolvimento do produto ou revenda.
+
+## Comece aqui
+
+- [AGENTS.md](AGENTS.md): regras comuns de operação para qualquer agente.
+- [CLAUDE.md](CLAUDE.md): entrada compatível com Claude, a partir das mesmas regras.
+- [Skills](.agents/skills/): procedimentos especializados, com uma única fonte de conteúdo.
+- [Documentação](docs/index.md): fluxos, dados, roteamento, testes e mapa operacional.
+- [Catálogo de telas](docs/catalogo-telas.json): referência estruturada de navegação, não uma lista de permissões garantidas.
+
+O conteúdo é genérico. As regras, credenciais, dados e preferências de cada organização devem permanecer no ambiente autorizado dessa organização, fora deste repositório.
+
+A documentação distingue comportamento observado, procedimento recomendado e capacidade que exige verificação na versão instalada. A tela e as permissões efetivamente disponíveis têm prioridade sobre exemplos históricos.

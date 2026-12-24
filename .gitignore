@@ -1,0 +1,18 @@
+# Dados operacionais e segredos nunca entram no manual público.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+*.sqlite-wal
+*.sqlite-shm
+.DS_Store
+dados-privados/
+exports/
+backups/
+.claude/settings.local.json

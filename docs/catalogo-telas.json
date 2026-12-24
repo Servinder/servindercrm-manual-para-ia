@@ -1,0 +1,517 @@
+{
+  "schema_version": 1,
+  "origem": "DeskcommCRM upstream v1.133.0, catálogo de navegação",
+  "aviso": "Referência histórica; confirme versão, módulo e permissões na organização ativa. Não contém dados de clientes.",
+  "telas": [
+    {
+      "grupo": "crm",
+      "tela": "Prospecção",
+      "rota": "/app/prospecting",
+      "acesso_declarado": "administrador"
+    },
+    {
+      "grupo": "atendimento",
+      "tela": "Inbox",
+      "rota": "/app/inbox",
+      "acesso_declarado": "todos"
+    },
+    {
+      "grupo": "atendimento",
+      "tela": "Radar",
+      "rota": "/app/radar",
+      "acesso_declarado": "todos"
+    },
+    {
+      "grupo": "atendimento",
+      "tela": "Agenda",
+      "rota": "/app/agenda",
+      "acesso_declarado": "todos"
+    },
+    {
+      "grupo": "crm",
+      "tela": "Lista de espera",
+      "rota": "/app/agenda/lista-de-espera",
+      "acesso_declarado": "todos"
+    },
+    {
+      "grupo": "atendimento",
+      "tela": "Respostas rápidas",
+      "rota": "/app/templates",
+      "acesso_declarado": "todos"
+    },
+    {
+      "grupo": "crm",
+      "tela": "Funis",
+      "rota": "/app/kanban",
+      "acesso_declarado": "todos"
+    },
+    {
+      "grupo": "crm",
+      "tela": "Campanhas",
+      "rota": "/app/campaigns",
+      "acesso_declarado": "todos"
+    },
+    {
+      "grupo": "crm",
+      "tela": "Contatos",
+      "rota": "/app/contacts",
+      "acesso_declarado": "todos"
+    },
+    {
+      "grupo": "crm",
+      "tela": "Empresas",
+      "rota": "/app/companies",
+      "acesso_declarado": "todos"
+    },
+    {
+      "grupo": "crm",
+      "tela": "Pessoas",
+      "rota": "/app/people",
+      "acesso_declarado": "todos"
+    },
+    {
+      "grupo": "crm",
+      "tela": "Tarefas",
+      "rota": "/app/tasks",
+      "acesso_declarado": "todos"
+    },
+    {
+      "grupo": "crm",
+      "tela": "Planos de tarefa",
+      "rota": "/app/tasks/planos",
+      "acesso_declarado": "todos"
+    },
+    {
+      "grupo": "crm",
+      "tela": "Chamadas",
+      "rota": "/app/calls",
+      "acesso_declarado": "gerente ou acima"
+    },
+    {
+      "grupo": "crm",
+      "tela": "Cold Call",
+      "rota": "/app/cold-call",
+      "acesso_declarado": "atendente ou acima"
+    },
+    {
+      "grupo": "crm",
+      "tela": "Produtos",
+      "rota": "/app/products",
+      "acesso_declarado": "todos"
+    },
+    {
+      "grupo": "crm",
+      "tela": "Serviços",
+      "rota": "/app/servicos",
+      "acesso_declarado": "todos"
+    },
+    {
+      "grupo": "crm",
+      "tela": "Importações",
+      "rota": "/app/imports",
+      "acesso_declarado": "gerente ou acima"
+    },
+    {
+      "grupo": "crm",
+      "tela": "Propostas",
+      "rota": "/app/proposals",
+      "acesso_declarado": "todos"
+    },
+    {
+      "grupo": "organizacao",
+      "tela": "Tipos de agendamento",
+      "rota": "/app/settings/tenant/agenda",
+      "acesso_declarado": "todos"
+    },
+    {
+      "grupo": "organizacao",
+      "tela": "Aviso de agendamento",
+      "rota": "/app/agenda/avisos",
+      "acesso_declarado": "administrador"
+    },
+    {
+      "grupo": "organizacao",
+      "tela": "Propostas",
+      "rota": "/app/settings/tenant/proposals",
+      "acesso_declarado": "gerente ou acima"
+    },
+    {
+      "grupo": "organizacao",
+      "tela": "Modelos de proposta",
+      "rota": "/app/settings/tenant/proposals/modelos",
+      "acesso_declarado": "gerente ou acima"
+    },
+    {
+      "grupo": "crm",
+      "tela": "Comandas",
+      "rota": "/app/comandas",
+      "acesso_declarado": "todos"
+    },
+    {
+      "grupo": "organizacao",
+      "tela": "Financeiro",
+      "rota": "/app/settings/tenant/financeiro",
+      "acesso_declarado": "todos"
+    },
+    {
+      "grupo": "crm",
+      "tela": "Etapas do funil",
+      "rota": "/app/settings/tenant/pipelines",
+      "acesso_declarado": "gerente ou acima"
+    },
+    {
+      "grupo": "ia",
+      "tela": "Agentes",
+      "rota": "/app/ai/agents",
+      "acesso_declarado": "gerente ou acima"
+    },
+    {
+      "grupo": "ia",
+      "tela": "Follow-ups",
+      "rota": "/app/ai/followups",
+      "acesso_declarado": "gerente ou acima"
+    },
+    {
+      "grupo": "ia",
+      "tela": "Fluxos de atendimento",
+      "rota": "/app/ai/atendimento",
+      "acesso_declarado": "gerente ou acima"
+    },
+    {
+      "grupo": "ia",
+      "tela": "Roteadores",
+      "rota": "/app/ai/routers",
+      "acesso_declarado": "gerente ou acima"
+    },
+    {
+      "grupo": "ia",
+      "tela": "Credenciais",
+      "rota": "/app/ai/credentials",
+      "acesso_declarado": "gerente ou acima"
+    },
+    {
+      "grupo": "ia",
+      "tela": "Provedores",
+      "rota": "/app/ai/providers",
+      "acesso_declarado": "gerente ou acima"
+    },
+    {
+      "grupo": "ia",
+      "tela": "Conhecimento",
+      "rota": "/app/ai/knowledge/sources",
+      "acesso_declarado": "gerente ou acima"
+    },
+    {
+      "grupo": "ia",
+      "tela": "Memória",
+      "rota": "/app/ai/memory",
+      "acesso_declarado": "gerente ou acima"
+    },
+    {
+      "grupo": "ia",
+      "tela": "Skills",
+      "rota": "/app/ai/skills",
+      "acesso_declarado": "gerente ou acima"
+    },
+    {
+      "grupo": "ia",
+      "tela": "Casos",
+      "rota": "/app/ai/cases",
+      "acesso_declarado": "atendente ou acima"
+    },
+    {
+      "grupo": "ia",
+      "tela": "Alertas",
+      "rota": "/app/ai/inbox",
+      "acesso_declarado": "todos"
+    },
+    {
+      "grupo": "ia",
+      "tela": "Aviso no WhatsApp",
+      "rota": "/app/ai/cases/avisos",
+      "acesso_declarado": "administrador"
+    },
+    {
+      "grupo": "ia",
+      "tela": "Propostas",
+      "rota": "/app/ai/proposals",
+      "acesso_declarado": "todos"
+    },
+    {
+      "grupo": "ia",
+      "tela": "Execuções",
+      "rota": "/app/ai/runs",
+      "acesso_declarado": "gerente ou acima"
+    },
+    {
+      "grupo": "ia",
+      "tela": "Uso e orçamento",
+      "rota": "/app/ai/usage",
+      "acesso_declarado": "gerente ou acima"
+    },
+    {
+      "grupo": "canais",
+      "tela": "Conexões",
+      "rota": "/app/connections",
+      "acesso_declarado": "administrador"
+    },
+    {
+      "grupo": "crm",
+      "tela": "Amigo",
+      "rota": "/app/integrations/amigo",
+      "acesso_declarado": "atendente ou acima"
+    },
+    {
+      "grupo": "canais",
+      "tela": "Nuvemshop",
+      "rota": "/app/integrations/nuvemshop",
+      "acesso_declarado": "administrador"
+    },
+    {
+      "grupo": "canais",
+      "tela": "Webhooks",
+      "rota": "/app/webhooks",
+      "acesso_declarado": "gerente ou acima"
+    },
+    {
+      "grupo": "analise",
+      "tela": "Faturamento",
+      "rota": "/app/faturamento",
+      "acesso_declarado": "todos"
+    },
+    {
+      "grupo": "crm",
+      "tela": "Cadências de e-mail",
+      "rota": "/app/cadencias",
+      "acesso_declarado": "gerente ou acima"
+    },
+    {
+      "grupo": "organizacao",
+      "tela": "Configurar cadências",
+      "rota": "/app/settings/cadencias",
+      "acesso_declarado": "administrador"
+    },
+    {
+      "grupo": "analise",
+      "tela": "Honorários",
+      "rota": "/app/honorarios",
+      "acesso_declarado": "todos"
+    },
+    {
+      "grupo": "analise",
+      "tela": "Vendas",
+      "rota": "/app/vendas",
+      "acesso_declarado": "todos"
+    },
+    {
+      "grupo": "analise",
+      "tela": "Desempenho",
+      "rota": "/app/metrics",
+      "acesso_declarado": "todos"
+    },
+    {
+      "grupo": "organizacao",
+      "tela": "Meta de vendas",
+      "rota": "/app/settings/metas",
+      "acesso_declarado": "gerente ou acima"
+    },
+    {
+      "grupo": "analise",
+      "tela": "Meta Ads",
+      "rota": "/app/ads/meta",
+      "acesso_declarado": "gerente ou acima"
+    },
+    {
+      "grupo": "analise",
+      "tela": "Google Ads",
+      "rota": "/app/ads/google",
+      "acesso_declarado": "gerente ou acima"
+    },
+    {
+      "grupo": "analise",
+      "tela": "Atividades",
+      "rota": "/app/activities",
+      "acesso_declarado": "todos"
+    },
+    {
+      "grupo": "analise",
+      "tela": "Painel de atendimento",
+      "rota": "/app/painel",
+      "acesso_declarado": "todos"
+    },
+    {
+      "grupo": "analise",
+      "tela": "Operação do dia",
+      "rota": "/app/operacao",
+      "acesso_declarado": "todos"
+    },
+    {
+      "grupo": "analise",
+      "tela": "Relatórios do dia",
+      "rota": "/app/operacao/relatorios",
+      "acesso_declarado": "gerente ou acima"
+    },
+    {
+      "grupo": "analise",
+      "tela": "Evolução da IA",
+      "rota": "/app/ai/evolution",
+      "acesso_declarado": "gerente ou acima"
+    },
+    {
+      "grupo": "analise",
+      "tela": "Audit Log",
+      "rota": "/app/audit",
+      "acesso_declarado": "gerente ou acima"
+    },
+    {
+      "grupo": "organizacao",
+      "tela": "Perfil",
+      "rota": "/app/settings/profile",
+      "acesso_declarado": "todos"
+    },
+    {
+      "grupo": "organizacao",
+      "tela": "Segurança",
+      "rota": "/app/settings/security",
+      "acesso_declarado": "todos"
+    },
+    {
+      "grupo": "organizacao",
+      "tela": "Notificações",
+      "rota": "/app/settings/notifications",
+      "acesso_declarado": "todos"
+    },
+    {
+      "grupo": "organizacao",
+      "tela": "App no celular",
+      "rota": "/app/settings/aplicativo",
+      "acesso_declarado": "todos"
+    },
+    {
+      "grupo": "organizacao",
+      "tela": "Equipe",
+      "rota": "/app/team",
+      "acesso_declarado": "todos"
+    },
+    {
+      "grupo": "organizacao",
+      "tela": "Distribuição de atendimento",
+      "rota": "/app/settings/atendimento",
+      "acesso_declarado": "gerente ou acima"
+    },
+    {
+      "grupo": "organizacao",
+      "tela": "Follow-up por etapa",
+      "rota": "/app/settings/followup-por-etapa",
+      "acesso_declarado": "gerente ou acima"
+    },
+    {
+      "grupo": "organizacao",
+      "tela": "Automações",
+      "rota": "/app/settings/automacoes",
+      "acesso_declarado": "gerente ou acima"
+    },
+    {
+      "grupo": "organizacao",
+      "tela": "Tags",
+      "rota": "/app/settings/tags",
+      "acesso_declarado": "gerente ou acima"
+    },
+    {
+      "grupo": "organizacao",
+      "tela": "Tipos de link do contato",
+      "rota": "/app/settings/links-de-contato",
+      "acesso_declarado": "administrador"
+    },
+    {
+      "grupo": "organizacao",
+      "tela": "Recursos opcionais",
+      "rota": "/app/settings/recursos",
+      "acesso_declarado": "gerente ou acima"
+    },
+    {
+      "grupo": "organizacao",
+      "tela": "Organização",
+      "rota": "/app/settings/tenant",
+      "acesso_declarado": "administrador"
+    },
+    {
+      "grupo": "organizacao",
+      "tela": "Conversões",
+      "rota": "/app/settings/conversoes",
+      "acesso_declarado": "administrador"
+    },
+    {
+      "grupo": "organizacao",
+      "tela": "Meta Ads",
+      "rota": "/app/settings/meta-ads",
+      "acesso_declarado": "administrador"
+    },
+    {
+      "grupo": "organizacao",
+      "tela": "Marca",
+      "rota": "/app/settings/marca",
+      "acesso_declarado": "administrador"
+    },
+    {
+      "grupo": "organizacao",
+      "tela": "Aparência",
+      "rota": "/app/settings/aparencia",
+      "acesso_declarado": "administrador"
+    },
+    {
+      "grupo": "organizacao",
+      "tela": "Plano e cobrança",
+      "rota": "/app/settings/billing",
+      "acesso_declarado": "administrador"
+    },
+    {
+      "grupo": "organizacao",
+      "tela": "LGPD",
+      "rota": "/app/lgpd/requests",
+      "acesso_declarado": "administrador"
+    },
+    {
+      "grupo": "organizacao",
+      "tela": "Ouvidoria",
+      "rota": "/app/ouvidoria",
+      "acesso_declarado": "administrador"
+    },
+    {
+      "grupo": "organizacao",
+      "tela": "API Tokens",
+      "rota": "/app/settings/api-tokens",
+      "acesso_declarado": "administrador"
+    },
+    {
+      "grupo": "organizacao",
+      "tela": "Trunk SIP",
+      "rota": "/app/settings/voip-trunk",
+      "acesso_declarado": "administrador"
+    },
+    {
+      "grupo": "organizacao",
+      "tela": "Servidor MCP externo",
+      "rota": "/app/settings/servidor-mcp-externo",
+      "acesso_declarado": "administrador"
+    },
+    {
+      "grupo": "organizacao",
+      "tela": "Extensões",
+      "rota": "/app/extensions",
+      "acesso_declarado": "todos"
+    },
+    {
+      "grupo": "organizacao",
+      "tela": "Dados externos",
+      "rota": "/app/integracao-dados",
+      "acesso_declarado": "todos"
+    },
+    {
+      "grupo": "organizacao",
+      "tela": "Ajuda",
+      "rota": "/app/ajuda",
+      "acesso_declarado": "todos"
+    }
+  ]
+}
