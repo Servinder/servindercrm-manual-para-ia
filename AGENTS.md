@@ -40,3 +40,9 @@ Utilize [ServinderCRM ✦︎ Operação](.agents/skills/servindercrm-operacao/SK
 
 ## Fila de decisão conjunta
 Na revisão, apresente somente o que exige decisão do operador ou trabalho conjunto agora. Deixe casos já organizados aguardando cliente, equipe, fornecedor ou data na fila de acompanhamento com tarefa e mecanismo ativo. Revalide antes de cada ponto, reabra apenas quando houver nova ação pertinente, e não conte tarefas abertas como cartões a aprovar. Consulte [tarefas e agenda](docs/tarefas-e-agenda.md#fila-de-decisão-conjunta-e-acompanhamento).
+
+## Fluxo de trabalho no Git
+
+- Trabalhe sempre na branch principal indicada pelo repositório remoto (`main` ou `master`; neste repositório, `main`). Antes de começar, confirme a branch e o estado local e atualize a branch principal com `git pull --ff-only`.
+- Não crie branches paralelas nem abra pull requests para mudanças neste repositório, salvo instrução expressa do responsável. Não force push, não sobrescreva trabalho de outros agentes e não descarte alterações locais. Se houver divergência ou mudanças concorrentes, preserve-as e reconcilie antes de continuar.
+- Versione apenas as mudanças do escopo autorizado e, ao publicar uma alteração autorizada, confirme o commit na branch principal remota. Não aplique esta regra ao repositório oficial upstream; preserve seu próprio fluxo de contribuição.
