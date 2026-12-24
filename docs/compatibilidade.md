@@ -2,9 +2,9 @@
 
 A fonte única é `.agents/skills/<nome>/SKILL.md` de **cada** repositório. Não há links entre manuais. Os arquivos usam nome e descrição no frontmatter e instruções Markdown, seguindo o padrão [Agent Skills](https://agentskills.io/).
 
-- `.claude → .agents` (link relativo do diretório inteiro, solicitado como convenção deste projeto).
-- Demais diretórios de provedor reservam o nome próprio, com `skills → ../.agents/skills`; isso deixa configurações específicas, workflows e outras funções livres de colisão.
-- `skills → .agents/skills` na raiz: compatibilidade com o layout de skills de uma formação [MUXI](https://muxi.org/docs/concepts/skills) e de workspace OpenClaw. Isto não cria uma formação MUXI nem concede acesso aos agentes nela.
+- Para Claude e cada provedor, a pasta `skills/` é real e cada pasta individual de skill é um link simbólico relativo à pasta correspondente em `.agents/skills/`. Ao entrar no diretório do provedor, cada skill aparece como atalho.
+- Exemplo: `.gemini/skills/<nome> → ../../.agents/skills/<nome>`. Os diretórios dos provedores permanecem livres para suas configurações e workflows próprios.
+- Cada entrada `skills/<nome> → ../.agents/skills/<nome>` na raiz: compatibilidade com o layout de skills de uma formação [MUXI](https://muxi.org/docs/concepts/skills) e de workspace OpenClaw. Isto não cria uma formação MUXI nem concede acesso aos agentes nela.
 - Codex, OpenClaw e outros agentes que aceitam `.agents/skills/` diretamente não precisam de diretório adicional. A relação de clientes que suportam o caminho comum está no [registro do projeto Vercel skills](https://github.com/vercel-labs/skills/blob/main/docs/agents.md).
 - Se o aplicativo não segue links de diretório ou exige importação, carregue a fonte canônica conforme o mecanismo oficial. O clone não ativa ferramentas externas e não muda configurações globais. Em clientes com sandbox, mantenha a leitura dentro do repositório.
 - No Hermes, a descoberta de skills do projeto requer confiança explícita no checkout; não altere essa configuração automaticamente. Consulte [a documentação](https://github.com/NousResearch/hermes-agent/blob/main/apps/docs/content/en/user-guide/features/skills.md#project-local-skills).
