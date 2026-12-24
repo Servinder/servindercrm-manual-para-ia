@@ -28,6 +28,10 @@ Acesse [as versões em ZIP](skills/versoes/README.md) para baixar os pacotes rea
 
 [ServinderCRM ✦︎ Operação](.agents/skills/servindercrm-operacao/SKILL.md). [Skills oficiais recomendadas](docs/skills-oficiais.md).
 
+## Ecossistema de skills
+
+As três skills próprias do CRM permanecem em manuais separados por papel; a skill geral de Clientes é complementar. Consulte [recomendação contextual e links diretos dos ZIPs](docs/ecossistema-skills.md) para selecionar somente o perfil pertinente, respeitando seu acesso.
+
 ## Créditos
 
 O ServinderCRM é baseado no projeto de código aberto [DeskcommCRM](https://github.com/melgarafael/DeskcommCRM), de Rafael Melgaço e seus colaboradores. Este manual é uma documentação própria da Servinder, dedicada aos seus procedimentos, papéis e fluxos de operação.

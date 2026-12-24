@@ -25,3 +25,5 @@
 - [Versionamento de skills](versionamento-skills.md)
 
 - [Skills oficiais e downloads](skills-oficiais.md)
+
+- [Ecossistema de skills e recomendação contextual](ecossistema-skills.md)

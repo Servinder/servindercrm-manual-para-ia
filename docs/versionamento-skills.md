@@ -12,3 +12,5 @@ Os ZIPs históricos em `skills/versoes/` são arquivos reais, nomeados `<nome>-v
 4. Confira a mudança e os links, faça commit/push conforme autorização e verifique o remoto. O índice de downloads aponta à revisão corrente.
 
 O pacote tem SKILL.md na raiz e arquivos complementares reais em references/ e/ou assets/, compatíveis com o layout de importação examinado do DeskcommCRM. O versionamento local não altera a versão no CRM, e a validação estrutural não substitui o parser ou teste de importação da versão instalada. Não instalar, publicar ou ativar em uma organização sem autorização.
+
+Confira também os links de ZIP direto no [inventário do ecossistema](ecossistema-skills.md) e nos manuais consumidores; preserve revisões anteriores como histórico.

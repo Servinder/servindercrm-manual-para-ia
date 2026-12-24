@@ -68,5 +68,6 @@ index=["# Skills e versões", "", "Os atalhos de diretórios apontam para a font
 for name,version,file,sha in rows:
     index.append(f"| {name} | {version} | [Baixar ZIP]({file}) | `{sha}` |")
 index.extend(["","As versões anteriores permanecem nesta pasta. A versão local no cabeçalho e no nome do ZIP não equivale ao identificador de versão criado pelo CRM. A existência do ZIP não comprova importação ou ativação no CRM.",""])
+index.extend(["", "## Ecossistema e histórico", "", "Consulte [a seleção contextual e os ZIPs das skills relacionadas](../../docs/ecossistema-skills.md). Este índice anuncia apenas a identidade canônica deste repositório; ZIPs de revisões anteriores ou identidades consolidadas são históricos e não devem ser recomendados para nova instalação.", ""])
 (VERSIONS/"README.md").write_text("\n".join(index),encoding="utf-8")
 print(f"{ROOT.name}: {len(rows)} ZIPs verificados.")

@@ -46,3 +46,7 @@ Na revisão, apresente somente o que exige decisão do operador ou trabalho conj
 - Trabalhe sempre na branch principal indicada pelo repositório remoto (`main` ou `master`; neste repositório, `main`). Antes de começar, confirme a branch e o estado local e atualize a branch principal com `git pull --ff-only`.
 - Não crie branches paralelas nem abra pull requests para mudanças neste repositório, salvo instrução expressa do responsável. Não force push, não sobrescreva trabalho de outros agentes e não descarte alterações locais. Se houver divergência ou mudanças concorrentes, preserve-as e reconcilie antes de continuar.
 - Versione apenas as mudanças do escopo autorizado e, ao publicar uma alteração autorizada, confirme o commit na branch principal remota. Não aplique esta regra ao repositório oficial upstream; preserve seu próprio fluxo de contribuição.
+
+## Ecossistema de skills
+
+Siga [recomendação contextual e links diretos dos ZIPs](docs/ecossistema-skills.md). Não ofereça perfis superiores sem contexto explícito de parceria/revenda ou administração de rede. Confirme autorização antes de configurar ou operar.

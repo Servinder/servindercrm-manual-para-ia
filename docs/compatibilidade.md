@@ -48,3 +48,5 @@ Fontes específicas: [GitHub Copilot](https://docs.github.com/en/copilot/concept
 Para publicar uma skill fora do clone, inclua as referências de documentação necessárias no pacote ou adapte seus caminhos; as skills deste manual pressupõem acesso à raiz do próprio repositório. Não envie dados operacionais, configurações locais ou segredos.
 
 **Muse Code (Meta):** lê diretamente `.agents/skills/` na raiz do repositório, conforme [documentação de skills](https://meta-models.github.io/muse-code-sdk/next/guides/extend/skills/). Não necessita alias adicional. Para agentes web, use a abertura do repositório/arquivo via conector autorizado em vez de pressupor descoberta local.
+
+A fonte local representa apenas o papel deste manual; veja [as três skills próprias e a skill complementar de Clientes](ecossistema-skills.md). Não replique fontes de perfis restritos para outros repositórios.

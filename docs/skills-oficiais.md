@@ -12,3 +12,5 @@ As skills oficiais são cópias do DeskcommCRM, com a marca original, revisão e
 [Catálogo de skills oficiais](https://github.com/Servinder/servindercrm-skills) · [Como usar e dependências](https://github.com/Servinder/servindercrm-skills/blob/main/docs/uso.md).
 
 Abra a origem/skill quando precisar do procedimento. Se a IA não tiver a skill instalada, consulte pelo acesso autorizado ou ofereça o ZIP ao usuário; não altere configuração global sem autorização. Não presuma que os guias externos são importáveis como agente de atendimento dentro do CRM.
+
+Para as três skills próprias e a skill geral de Clientes, consulte [o ecossistema de skills](ecossistema-skills.md).
