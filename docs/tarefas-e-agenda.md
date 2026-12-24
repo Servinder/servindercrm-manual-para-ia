@@ -34,3 +34,17 @@ Consulte disponibilidade e regras da organização antes de agendar. Guarde data
 ## Retorno e responsabilidade
 
 Se uma atividade depender de uma integração externa, confirme que ela pode ser executada com a autorização e a ferramenta disponíveis. Caso a ação não seja possível, registre claramente o que a pessoa responsável precisa fazer, sem marcar como concluído. Para reavaliação automática, configure condição de disparo, janela, limite de tentativas, interrupção após resposta ou encerramento e critério de saída. Não crie um ciclo de tarefas ou contatos repetidos.
+
+## Fila de decisão conjunta e acompanhamento
+Mantenha duas listas distintas, por organização e contexto autorizado:
+
+| Lista | Critério de entrada | Tratamento |
+|---|---|---|
+| Decisão conjunta | Solicitação nova que exige ação, mudança material, decisão de política, aprovação de proposta ou próxima ação efetivamente exigível; há algo concreto que o operador ou a IA precisa resolver agora. | Priorize urgência e impacto, revalide histórico, tarefa, decisões anteriores e prazo; apresente somente um ponto de cada vez, com uma decisão clara. Avance após decisão e execução verificada. |
+| Acompanhamento | A nossa parte já foi executada e verificada; falta resposta do cliente, equipe, fornecedor, data programada, ou outra condição externa. | Mantenha a tarefa vinculada, prazo, condição de retomada, evidência e monitoramento ativo. Não reapresente sem novidade nem antecipe tarefa futura. Não encerre artificialmente. |
+
+Tarefa aberta, pendente ou vencida não significa automaticamente que o operador precisa decidir. Um prazo vencido só justifica reabrir o ponto se houver ação concreta e prioritária agora, conforme as regras ou decisão da organização. Use o cadastro e as definições vigentes na organização como fonte de verdade; não imponha uma política genérica de horário, prazo, canal ou prioridade.
+
+Antes de exibir um cartão, confirme que ainda há ação conjunta necessária e identifique qual. Se o ponto ativo deixou de exigir decisão, retire-o da fila sem interpretar isso como aprovação de gravações. Se não houver pontos acionáveis, diga que a fila de decisão está em dia; informe acompanhamentos separadamente quando pertinente, sem reabrir cada caso. Continue revisando também os acompanhamentos e tarefas futuras, silenciosamente quando nada mudou. Não confunda número de tarefas abertas com número de decisões.
+
+Quando houver consulta interna ou externa, determine o canal autorizado e destinatário pelas regras da organização, apresente a consulta para a aprovação exigida e vincule à tarefa a pergunta, evidência de envio, condição de resposta e próxima ação. Reuse e atualize a tarefa existente se o objetivo for o mesmo; não multiplique tarefas nem consultas. Se a resposta vier diretamente ao cliente, registre a evidência, sem duplicar o envio. Quando a resposta ou condição programada criar nova ação, reabra somente o ponto necessário, sob as permissões e regras da organização. Não automatize comunicação externa sem autorização aplicável.

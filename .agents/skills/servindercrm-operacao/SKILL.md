@@ -2,7 +2,7 @@
 name: servindercrm-operacao
 description: Operar a caixa de entrada, conversas, canais conectados e sincronização do Servinder CRM em uma organização existente; conferir recebimento, autorização e histórico; diagnosticar falhas, medir e validar resultados antes de declarar conclusão.
 metadata:
-  version: "v0002"
+  version: "v0003"
   display_name: "ServinderCRM ✦︎ Operação"
 ---
 
@@ -29,3 +29,6 @@ Os documentos complementares ficam em `references/` desta skill; no checkout, ap
 ## Skills complementares
 
 Consulte [as skills oficiais recomendadas e os links para download](references/skills-oficiais.md). Não copie material upstream neste repositório. Confirme permissões e versão; o guia oficial não substitui as regras da ServinderCRM.
+
+## Fila de decisão conjunta
+Apresente um ponto por vez, apenas quando houver ação conjunta agora ou decisão necessária do operador. Tarefa aberta, vencida ou futura não é, por si só, decisão: se a nossa parte está concluída e o retorno depende de cliente, equipe, fornecedor ou data, mantenha o acompanhamento silencioso. Revalide a condição, prioridade, histórico e prazo antes de reapresentar. Use a tarefa existente e o mecanismo de monitoramento ativo; não repita consulta nem encerre indevidamente. Reabra o ponto quando um fato novo ou prazo acionável exigir uma decisão ou por solicitação do responsável. Consulte [Tarefas e agenda](references/tarefas-e-agenda.md) para o fluxo, separando o total de acompanhamentos do total de pontos que exigem decisão agora.

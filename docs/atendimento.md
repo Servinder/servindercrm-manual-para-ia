@@ -26,3 +26,6 @@ Veja [Contatos e memória](contatos-e-memoria.md) e [Validação](validacao.md).
 ## Encerramento e retomada
 
 Arquivar a conversa não é excluir mensagens nem concluir automaticamente todos os negócios do contato. Verifique separadamente se o atendimento foi respondido, se há pendência, se o negócio foi entregue e se tarefas permanecem abertas. Uma mensagem nova pode reabrir a conversa; reutilize o negócio existente se for a mesma demanda e crie outro somente se houver objetivo distinto e regras autorizadas. Não invente mensagens para preencher histórico perdido. Antes de reenviar após erro, confira se a mensagem já foi registrada/entregue.
+
+## Fila de decisão conjunta
+Na revisão assistida, priorize solicitações sem encaminhamento ou decisões necessárias agora. Caso já organizado, aguardando resposta de terceiro ou data futura, fica em acompanhamento, não como um novo cartão. Leia o [procedimento de tarefas e agenda](tarefas-e-agenda.md#fila-de-decisão-conjunta-e-acompanhamento) antes de propor ações ou retornar a um caso. A revisão pode conferir tudo, mas apresenta apenas o que requer trabalho conjunto ou definição do operador.

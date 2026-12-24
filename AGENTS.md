@@ -37,3 +37,6 @@ Antes de gravações em lote, confirme organização, conjunto de registros, cam
 ## Skill própria e referências oficiais
 
 Utilize [ServinderCRM ✦︎ Operação](.agents/skills/servindercrm-operacao/SKILL.md) e consulte [as skills oficiais recomendadas](docs/skills-oficiais.md).
+
+## Fila de decisão conjunta
+Na revisão, apresente somente o que exige decisão do operador ou trabalho conjunto agora. Deixe casos já organizados aguardando cliente, equipe, fornecedor ou data na fila de acompanhamento com tarefa e mecanismo ativo. Revalide antes de cada ponto, reabra apenas quando houver nova ação pertinente, e não conte tarefas abertas como cartões a aprovar. Consulte [tarefas e agenda](docs/tarefas-e-agenda.md#fila-de-decisão-conjunta-e-acompanhamento).
