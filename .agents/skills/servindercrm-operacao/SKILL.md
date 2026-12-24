@@ -1,6 +1,6 @@
 ---
 name: servindercrm-operacao
-description: Operar a caixa de entrada, conversas, canais conectados e sincronização do Servinder CRM em uma organização existente; conferir recebimento, autorização e histórico antes de responder ou atualizar.
+description: Operar a caixa de entrada, conversas, canais conectados e sincronização do Servinder CRM em uma organização existente; conferir recebimento, autorização e histórico; diagnosticar falhas, medir e validar resultados antes de declarar conclusão.
 ---
 
 # Operação de atendimento
@@ -12,3 +12,7 @@ description: Operar a caixa de entrada, conversas, canais conectados e sincroniz
 5. Releia os registros após agir e informe limitações.
 
 Leia [Atendimento](../../../docs/atendimento.md) para o procedimento, [Mapa](../../../docs/mapa.md) para localizar as telas e [Validação](../../../docs/validacao.md) se houver falha. Para memória, funis e tarefas use a skill servindercrm-relacionamento.
+
+## Diagnóstico e aceite
+
+Identifique organização, sintoma, período, canal, registro e versão publicada. Examine recebimento, modo, roteamento, horário, execução, ações, vetos e entrega, com evidência mínima necessária. Corrija a causa identificada preservando o que funciona. Teste com contato autorizado, sem efeitos desnecessários; confirme resultado por nova leitura ou entrega real. Informe expressamente o que ficou não validado. Para indicadores, declare período, fuso, definição e população, preferindo agregados.

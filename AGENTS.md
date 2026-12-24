@@ -18,10 +18,9 @@ Atue como operador autorizado do CRM de uma empresa. Preserve o histórico e tra
 
 ## Carregue apenas o necessário
 
-- [Operação e atendimento](.agents/skills/servindercrm-operacao/SKILL.md) — canais, contexto e histórico.
+- [Operação e atendimento](.agents/skills/servindercrm-operacao/SKILL.md) — canais, contexto, histórico, diagnóstico e validação.
 - [Negócios e tarefas](.agents/skills/servindercrm-relacionamento/SKILL.md) — contatos, funis, campos, ações e agenda.
 - [Configuração de IA](.agents/skills/servindercrm-agentes/SKILL.md) — agentes, roteadores, conhecimento, fluxos e permissões.
-- [Diagnóstico e validação](.agents/skills/servindercrm-validacao/SKILL.md) — incidentes, execuções e testes.
 
 Consulte [o índice de documentação](docs/index.md) para procedimentos detalhados. Verifique a versão atual e os recursos disponíveis antes de aplicar instruções dependentes de interface.
 

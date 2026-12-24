@@ -8,7 +8,7 @@ O objetivo é organizar o atendimento, o relacionamento com contatos, os negóci
 
 - [AGENTS.md](AGENTS.md): regras comuns de operação para qualquer agente.
 - [CLAUDE.md](CLAUDE.md): entrada compatível com Claude, a partir das mesmas regras.
-- [Skills](.agents/skills/): procedimentos especializados, com uma única fonte de conteúdo.
+- [Skills](.agents/skills/): três skills especializadas, com uma única fonte de conteúdo.
 - [Documentação](docs/index.md): fluxos, dados, roteamento, testes e mapa operacional.
 - [Catálogo de telas](docs/catalogo-telas.json): referência estruturada de navegação, não uma lista de permissões garantidas.
 
