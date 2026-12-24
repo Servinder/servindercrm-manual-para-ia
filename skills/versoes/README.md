@@ -4,7 +4,7 @@ Os atalhos de diretórios apontam para a fonte canônica em `.agents/skills/`. P
 
 | Skill | Versão atual | ZIP | SHA-256 |
 |---|---|---|---|
-| servindercrm-operacao | v0004 | [Baixar ZIP](servindercrm-operacao-v0004.zip) | `375b28dc7ace323d5234a3e91b666439ab2ab02616934b2a5f5ada6b064ca1fe` |
+| servindercrm-operacao | v0005 | [Baixar ZIP](servindercrm-operacao-v0005.zip) | `dea3bf4ea1c21443c62f40a01ba051d20b7bd8495ae35cce86104eb687c6eae6` |
 
 As versões anteriores permanecem nesta pasta. A versão local no cabeçalho e no nome do ZIP não equivale ao identificador de versão criado pelo CRM. A existência do ZIP não comprova importação ou ativação no CRM.
 
