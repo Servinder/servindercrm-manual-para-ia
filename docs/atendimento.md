@@ -22,3 +22,7 @@ Identifique a organização selecionada, conta/canal e autorização. Um canal p
 - Uma mensagem apagada, mídia indisponível ou histórico ausente deve ser descrita como indisponível; não conclua seu conteúdo.
 
 Veja [Contatos e memória](contatos-e-memoria.md) e [Validação](validacao.md).
+
+## Encerramento e retomada
+
+Arquivar a conversa não é excluir mensagens nem concluir automaticamente todos os negócios do contato. Verifique separadamente se o atendimento foi respondido, se há pendência, se o negócio foi entregue e se tarefas permanecem abertas. Uma mensagem nova pode reabrir a conversa; reutilize o negócio existente se for a mesma demanda e crie outro somente se houver objetivo distinto e regras autorizadas. Não invente mensagens para preencher histórico perdido. Antes de reenviar após erro, confira se a mensagem já foi registrada/entregue.

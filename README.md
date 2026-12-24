@@ -15,3 +15,7 @@ O objetivo é organizar o atendimento, o relacionamento com contatos, os negóci
 O conteúdo é genérico. As regras, credenciais, dados e preferências de cada organização devem permanecer no ambiente autorizado dessa organização, fora deste repositório.
 
 A documentação distingue comportamento observado, procedimento recomendado e capacidade que exige verificação na versão instalada. A tela e as permissões efetivamente disponíveis têm prioridade sobre exemplos históricos.
+
+## Compatibilidade com agentes
+
+Consulte [as pastas e links simbólicos](docs/compatibilidade.md). As skills são locais a este repositório e não dependem dos manuais de administração da rede ou de parceiros.

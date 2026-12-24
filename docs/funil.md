@@ -36,3 +36,7 @@ No exemplo, a Central avisa em Aguardando equipe e Pronto para produzir, quando 
 ## Vocabulário e motivos
 
 Adote termos claros como Contato, Negócio, Concluído e Cancelado quando o relacionamento não for exclusivamente venda. Motivos de resultado devem dizer o que aconteceu: dúvida atendida, indicação registrada, entrega realizada ou parceria concretizada. Motivos de encerramento podem incluir desistência explícita, inviabilidade, duplicidade confirmada, fora do escopo ou sem retorno após revisão. Só registre o motivo que corresponde ao caso.
+
+## Indicadores e manutenção
+
+Confirme se o campo de probabilidade é empregado pelo CRM em previsão financeira, indicadores de ganho ou outros relatórios. Se for, não o trate como porcentagem objetiva de trabalho concluído: defina o significado operacional com a equipe. Mantenha razões de ganho e perda compatíveis com os resultados reais. Antes de mudar etapas existentes, identifique cards e regras vinculadas; preserve identificadores e históricos sempre que possível. Não exclua etapas ocupadas nem altere mapas automáticos sem planejamento de migração e teste.

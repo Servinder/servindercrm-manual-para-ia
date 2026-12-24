@@ -30,3 +30,7 @@ A existência de uma tarefa no CRM não garante que um agente será acordado na 
 ## Agenda
 
 Consulte disponibilidade e regras da organização antes de agendar. Guarde data/hora, fuso, tipo, duração, participante, dono e compromisso confirmado. Não use agenda para afazeres sem horário; use tarefa. Alterações e cancelamentos devem respeitar autorização e ser confirmados por nova leitura.
+
+## Retorno e responsabilidade
+
+Se uma atividade depender de uma integração externa, confirme que ela pode ser executada com a autorização e a ferramenta disponíveis. Caso a ação não seja possível, registre claramente o que a pessoa responsável precisa fazer, sem marcar como concluído. Para reavaliação automática, configure condição de disparo, janela, limite de tentativas, interrupção após resposta ou encerramento e critério de saída. Não crie um ciclo de tarefas ou contatos repetidos.

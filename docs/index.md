@@ -18,3 +18,6 @@
 - Conferir interface, documentação da versão, capacidades e permissões reais antes de atualizar uma alegação.
 - Registrar em linguagem clara o comportamento verificado, os limites e a forma de validar.
 - Markdown é a fonte de instruções; JSON serve a referências estruturadas. Um eventual banco SQLite versionado só pode conter informações públicas ou sintéticas e deve ter origem reproduzível e revisável.
+
+- Evitar dependências de leitura entre repositórios: cada manual é autônomo e seus exemplos não concedem acesso.
+- Consultar [compatibilidade de agentes](compatibilidade.md) para os caminhos de skills e limitações de descoberta.

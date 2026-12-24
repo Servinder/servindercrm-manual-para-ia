@@ -37,3 +37,9 @@ A criação dos campos é uma recomendação de modelagem, não instrução de m
 Preferência, se explicitada: “Prefere receber as novidades pelo canal em que iniciou o contato.”
 
 Não grave o exemplo em registros reais. Não registre orientação sexual, religião, saúde ou outros atributos sensíveis por inferência ou como condição de atendimento.
+
+## Registros existentes e continuidade
+
+Quando não houver ficha associada a uma mensagem recebida, busque primeiro as identidades pelo canal. Se a criação for autorizada e não houver registro correspondente, crie somente os dados comprovados, vincule a conversa e confira o relacionamento. Uma pessoa pode ter vários negócios para objetivos distintos; não una negociações diferentes só porque são da mesma pessoa. Se não houver troca substantiva, mantenha a ficha e o histórico sem preencher um resumo artificial.
+
+Ao registrar contexto em lote, guarde a fonte e data de cada fato quando relevantes, preserve observações humanas e não substitua texto existente sem verificar o que continua válido.

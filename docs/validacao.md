@@ -31,3 +31,7 @@ Quando faltar uma evidência, declare 'não validado'. Se um erro for persistent
 ## Indicadores operacionais
 
 Para medir, identifique período, fuso, população, definição e origem. Exemplos: tempo até primeira resposta, idade do card por etapa, tarefas vencidas, conversas em espera, frequência de handoff, conversão por resultado, uso/custo de IA. Conte resultados concretos, não somente respostas simuladas ou previsões. Prefira relatórios agregados; use o mínimo de mensagens reais necessário e não exporte dados pessoais para o manual.
+
+## Teste mínimo antes de habilitar um fluxo
+
+Teste, conforme o escopo: primeira mensagem, retorno à conversa existente, identidade ambígua, ferramenta ausente, entrada inesperada, campo sem valor informado, ação humana, repetição do mesmo evento e interrupção após conclusão. Para rota restrita, inclua remetente autorizado e não autorizado. Use dados sintéticos e a organização de teste autorizada; não habilite automação baseada apenas em uma resposta textual.

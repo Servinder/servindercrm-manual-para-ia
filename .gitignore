@@ -16,3 +16,9 @@ dados-privados/
 exports/
 backups/
 .claude/settings.local.json
+
+# Configurações pessoais de agentes e logs locais.
+.agents/settings.local.json
+**/mcp.local.json
+**/settings.local.json
+**/*.log

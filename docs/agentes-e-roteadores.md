@@ -34,3 +34,7 @@ Isto é um desenho de papéis, não afirmação de que o CRM permita delegação
 ## Limites de publicação e acesso
 
 Não publique agente administrativo cujo acesso ainda não foi comprovado. Não altere fallback para um agente privilegiado disponível ao público. Se uma ferramenta faltar (por exemplo, edição de produtos ou mudança de etapa), informe a lacuna; use interface autorizada ou ação humana em vez de alegar execução. Uma ferramenta de busca não implica ferramenta de escrita.
+
+## Revisão de versões e transferência
+
+Registre a versão publicada e o estado do roteamento antes da mudança; mantenha uma referência para reversão. Para cada função, anote as ações necessárias, as ferramentas efetivamente observadas, os campos/escopos acessíveis e a evidência de teste. A passagem entre agentes ou para humano precisa manter o contexto, o estado do atendimento e a responsabilidade pelo próximo passo. Não duplique regras de sistema e conteúdo de conhecimento dentro de vários prompts. Antes de ampliar permissões, verifique se uma ferramenta mais restrita resolve a mesma tarefa.
