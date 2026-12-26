@@ -26,8 +26,8 @@ Acesse [as versões em ZIP](skills/versoes/README.md) para baixar os pacotes rea
 
 ## Skills próprias
 
-- [ServinderCRM ✦︎ Operação](.agents/skills/servindercrm-operacao/SKILL.md) · [ZIP v0007](skills/versoes/servindercrm-operacao-v0007.zip): base de operação cotidiana.
-- [ServinderCRM ✦︎ Prospecção](.agents/skills/servindercrm-prospeccao/SKILL.md) · [ZIP v0002](skills/versoes/servindercrm-prospeccao-v0002.zip): Apify direto e prospecção nativa, com uma única referência especializada.
+- [ServinderCRM ✦︎ Operação](.agents/skills/servindercrm-operacao/SKILL.md) · [ZIP v0008](skills/versoes/servindercrm-operacao-v0008.zip): base de operação cotidiana.
+- [ServinderCRM ✦︎ Prospecção](.agents/skills/servindercrm-prospeccao/SKILL.md) · [ZIP v0003](skills/versoes/servindercrm-prospeccao-v0003.zip): Apify direto e prospecção nativa, com uma única referência especializada.
 
 [Skills oficiais recomendadas](docs/skills-oficiais.md).
 

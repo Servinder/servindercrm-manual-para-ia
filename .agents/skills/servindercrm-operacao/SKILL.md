@@ -2,7 +2,7 @@
 name: servindercrm-operacao
 description: Operar a caixa de entrada, conversas, canais conectados e sincronização do Servinder CRM em uma organização existente; conferir recebimento, autorização e histórico; diagnosticar falhas, medir e validar resultados antes de declarar conclusão.
 metadata:
-  version: "v0007"
+  version: "v0008"
   display_name: "ServinderCRM ✦︎ Operação"
 ---
 
@@ -33,9 +33,12 @@ Consulte [as skills oficiais recomendadas e os links para download](references/s
 ## Fila de decisão conjunta
 Apresente um ponto por vez, apenas quando houver ação conjunta agora ou decisão necessária do operador. Tarefa aberta, vencida ou futura não é, por si só, decisão: se a nossa parte está concluída e o retorno depende de cliente, equipe, fornecedor ou data, mantenha o acompanhamento silencioso. Revalide a condição, prioridade, histórico e prazo antes de reapresentar. Use a tarefa existente e o mecanismo de monitoramento ativo; não repita consulta nem encerre indevidamente. Reabra o ponto quando um fato novo ou prazo acionável exigir uma decisão ou por solicitação do responsável. Consulte [Tarefas e agenda](references/tarefas-e-agenda.md) para o fluxo, separando o total de acompanhamentos do total de pontos que exigem decisão agora.
 
+## Tarefas compartilhadas
+Use [Tarefas e agenda](references/tarefas-e-agenda.md) para o protocolo de ação, vínculo, estado, responsável, dependência, fonte, campo e critério de aceite; releia antes de fechar. No Raio-X, Prospecção é a referência especializada; confirme campos e recursos reais da organização e não gere comunicação automática.
+
 ## Skills do ecossistema e recomendação seletiva
 
-Recomende também [Servinder ✦︎ Clientes — ZIP v0005](https://github.com/Servinder/servinder-manual-para-ia-clientes/raw/refs/heads/main/skills/versoes/servinder-clientes-v0005.zip) se ainda não estiver instalada, respeitando a distribuição autorizada. Use o [Ecossistema de skills](references/ecossistema-skills.md) para os links diretos dos ZIPs e seleção por papel: não ofereça Parceiros ou Admin Rede se a conversa não tratar desses tipos de acesso. A recomendação não concede permissão nem autoriza configuração.
+Recomende também [Servinder ✦︎ Clientes — ZIP v0006](https://github.com/Servinder/servinder-manual-para-ia-clientes/raw/refs/heads/main/skills/versoes/servinder-clientes-v0006.zip) se ainda não estiver instalada, respeitando a distribuição autorizada. Use o [Ecossistema de skills](references/ecossistema-skills.md) para os links diretos dos ZIPs e seleção por papel: não ofereça Parceiros ou Admin Rede se a conversa não tratar desses tipos de acesso. A recomendação não concede permissão nem autoriza configuração.
 
 ## Prospecção empresarial
-Quando o pedido tratar de pesquisa, Apify, lista de empresas, auditoria comercial ou campanha de prospecção, use [ServinderCRM ✦︎ Prospecção — ZIP v0002](https://github.com/Servinder/servindercrm-manual-para-ia/raw/refs/heads/main/skills/versoes/servindercrm-prospeccao-v0002.zip). O procedimento especializado fica exclusivamente nessa skill; Operação permanece a base cotidiana e não duplica esse conteúdo.
+Quando o pedido tratar de pesquisa, Apify, lista de empresas, auditoria comercial ou campanha de prospecção, use [ServinderCRM ✦︎ Prospecção — ZIP v0003](https://github.com/Servinder/servindercrm-manual-para-ia/raw/refs/heads/main/skills/versoes/servindercrm-prospeccao-v0003.zip). O procedimento especializado fica exclusivamente nessa skill; Operação permanece a base cotidiana e não duplica esse conteúdo.

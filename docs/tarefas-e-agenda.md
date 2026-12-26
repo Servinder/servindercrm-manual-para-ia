@@ -23,6 +23,13 @@ Exemplo sintético:
 
 Uma tarefa humana pode continuar aberta depois de uma conversa respondida; mantenha o negócio na etapa apropriada. Feche só quando concluída. O caso permite apresentar a situação à equipe com resumo objetivo; não declare transferência realizada se o recurso só propôs uma ação.
 
+## Protocolo compartilhado de tarefa
+Use o estado e os identificadores reais retornados pelo CRM. Quando a interface expuser os estados `pending`, `in_progress`, `done` e `cancelled`, interprete-os respectivamente como trabalho pendente, iniciado, aceito como concluído e cancelado com motivo; se a instalação usar outros nomes, mapeie sem criar status fictícios. Dependência externa e decisão necessária são condições do trabalho, não estados inventados.
+
+Registre, nos campos existentes e na descrição quando não houver campo específico: contato e negócio vinculados (quando aplicável), ação concreta, responsável por papel e atribuição real, prazo, dependência ou condição de retomada, fonte/data da evidência, campo/registro a atualizar, resultado esperado e critério de aceite. Use a organização e suas definições vigentes como fonte de verdade. Antes de criar, consulte tarefas abertas e histórico pelo mesmo vínculo e objetivo; atualize a existente, incluindo resposta recebida e novo próximo passo. Compare o valor pretendido ao atual, aplique apenas a alteração autorizada e releia para verificar. Encerre só após verificar resultado e critério de aceite; se não houver trabalho acionável, registre a lacuna em vez de gerar uma tarefa para cada campo vazio.
+
+Na pesquisa pré-contato, crie uma tarefa de validação humana por perfil social candidato distinto quando houver evidência de possível associação, deduplicando por organização, contato, plataforma e URL canônica. Peça confirmação objetiva de identidade, preserve a origem e registre a decisão no CRM; candidato não é fato confirmado. Não transforme tarefas em envio automático de mensagem.
+
 ## IA e trabalho futuro
 
 A existência de uma tarefa no CRM não garante que um agente será acordado na data. Para execução futura, confirme que existe gatilho, follow-up ou mecanismo de agenda compatível e habilitado, com teste de execução. Se somente humanos conseguem executar as ações, atribua ao responsável autorizado. Não crie disparos automáticos disfarçados de tarefas.
